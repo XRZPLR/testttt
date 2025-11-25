@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Page</title>
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+        
+        h1 {
+            font-weight: bold;
+            font-size: 48px;
+            margin: 0;
+            text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #fff;
+        }
+        
+        h2 {
+            font-weight: normal;
+            font-size: 24px;
+            margin-top: 10px;
+            margin-bottom: 50px;
+            text-shadow: 0 0 8px #fff, 0 0 15px #fff;
+        }
+        
+        .products-container {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        
+        .product-card {
+            background: linear-gradient(145deg, #2a2a2a, #1a1a1a);
+            border: 2px solid #444;
+            border-radius: 15px;
+            padding: 30px;
+            width: 200px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(255, 255, 255, 0.1);
+        }
+        
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+            border-color: #666;
+        }
+        
+        .product-card h3 {
+            margin: 0;
+            font-size: 24px;
+            text-shadow: 0 0 5px #fff;
+        }
+        
+        .message {
+            margin-top: 40px;
+            font-size: 20px;
+            text-shadow: 0 0 10px #fff;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .message.show {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+    <!-- MAIN HEADING - Easy to find and change -->
+    <h1>test - mega folders - all types (like it? :D)</h1>
+    
+    <!-- SUBHEADING - Easy to find and change -->
+    <h2>telegram - @yourusername</h2>
+    
+    <!-- PRODUCT OPTIONS - Easy to find and change names -->
+    <div class="products-container">
+        <div class="product-card" onclick="showMessage()">
+            <h3>mega cp, 10gb/h3>
+        </div>
+        <div class="product-card" onclick="showMessage()">
+            <h3>mega 1gb and previews</h3>
+        </div>
+        <div class="product-card" onclick="showMessage()">
+            <h3>more...</h3>
+        </div>
+    </div>
+    
+    <!-- MESSAGE THAT APPEARS - Easy to find and change -->
+    <div class="message" id="message">this is a test, if u say yes then ill make a full one!</div>
+    
+    <script>
+        function showMessage() {
+            const msg = document.getElementById('message');
+            msg.classList.add('show');
+            setTimeout(() => {
+                msg.classList.remove('show');
+            }, 2000);
+        }
+    </script>
+</body>
+</html>
